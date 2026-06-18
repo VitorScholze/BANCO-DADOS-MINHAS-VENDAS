@@ -44,12 +44,6 @@ Cada produto pode ser vendido para apenas um cliente, enquanto um cliente pode c
 * `JOIN`
 * Funções de agregação (`SUM`, `MAX` e `MIN`)
 
-## ▶️ Como executar
-
-1. Crie um banco de dados no MySQL.
-2. Execute os scripts de criação das tabelas.
-3. Insira alguns dados de exemplo.
-4. Execute as consultas disponíveis no arquivo `consultas.sql`.
 
 ---
 
